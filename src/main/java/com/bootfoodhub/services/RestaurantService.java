@@ -22,4 +22,13 @@ public class RestaurantService {
     public List<Restaurant> getAllRestaurants() {
         return restaurantRepository.findAll();
     }
+   
+
+ public Restaurant updateRestaurant(int id, Restaurant restaurant) {
+    restaurant.setId(id);
+    return restaurantRepository.save(restaurant);
+}
+public void deleteRestaurant(int id) {
+    restaurantRepository.deleteById(id);
+}
 }
