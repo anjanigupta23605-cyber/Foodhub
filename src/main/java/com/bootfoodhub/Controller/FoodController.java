@@ -11,7 +11,7 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RestController;
 
 import com.bootfoodhub.entities.Food;
-import com.bootfoodhub.entities.Restaurant;
+//import com.bootfoodhub.entities.Restaurant;
 import com.bootfoodhub.services.FoodService;
 //import com.bootfoodhub.services.RestaurantService;
 
